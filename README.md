@@ -61,8 +61,7 @@ I'm **Vanama Venkata Sai Naveen Kumar**, a passionate **Data Analytics Professio
 ### 🔧 Tools & Platforms
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25041?style=for-the-badge&logo=apachespark&logoColor=white)
-
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ---
 
 ## 🌐 Connect With Me
